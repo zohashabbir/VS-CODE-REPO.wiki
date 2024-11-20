@@ -1,6 +1,6 @@
 Welcome to the VS-CODE-REPO  Wiki!
 Visual Studio Code is a lightweight, fast, and powerful source code editor available for Windows, macOS, and Linux. It includes support for debugging, Git control, syntax highlighting, Intellisense code completion, and much more!
-<br>**General characteristics of wiki**
+<br>**General characteristics of repo**
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
